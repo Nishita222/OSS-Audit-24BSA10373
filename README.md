@@ -1,4 +1,4 @@
-# OSS Audit - Shaurya Pethe | 24BAI10600
+# OSS Audit - NISHITA | 24BSA10373
 
 **Course:** Open Source Software  
 **Chosen Software:** Git (Licensed under GPL v2)  
