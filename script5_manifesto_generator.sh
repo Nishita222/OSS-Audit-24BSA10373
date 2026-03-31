@@ -1,7 +1,7 @@
 #!/bin/bash
 # =============================================================================
 # Script 5: The Open Source Manifesto Generator
-# Author: Shaurya Pethe | Roll No: 24BAI10600
+# Author: Nishita | Roll No: 24BSA10373
 # Course: Open Source Software | Chosen Software: Git
 # Description: Interactively asks the user three questions and generates a
 #              personalised open-source philosophy statement saved to a .txt file.
